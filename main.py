@@ -20,7 +20,7 @@ def show_bytes(PRed: int, PGreen: int, PBlue: int) -> None:
     print("- Red {}".format(PRed))
     print("- Green {}".format(PGreen))
     print("- Blue {}".format(PBlue))
-    print("- Binary {:08b}".format(PRed))
+    print("- Binary {:08b} {:08b} {:08b}".format(PRed, PGreen, PBlue))
     print("- Hex #{:02x}{:02x}{:02x}".format(PRed, PGreen, PBlue))
 
 
